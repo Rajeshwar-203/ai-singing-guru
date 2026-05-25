@@ -1,0 +1,108 @@
+.tala-metronome {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 8px;
+  background: rgba(8, 10, 13, 0.54);
+}
+
+.tala-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.tala-header span,
+.tala-controls label {
+  color: #90a0ad;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.tala-header strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 22px;
+}
+
+.tala-header p {
+  margin: 6px 0 0;
+  color: #c5d0da;
+}
+
+.tala-header button {
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid rgba(248, 214, 109, 0.45);
+  border-radius: 8px;
+  color: #081015;
+  background: #f8d66d;
+  cursor: pointer;
+  font-weight: 900;
+}
+
+.tala-controls {
+  display: grid;
+  grid-template-columns: minmax(140px, 0.6fr) minmax(180px, 1fr);
+  gap: 14px;
+}
+
+.tala-controls label {
+  display: grid;
+  gap: 8px;
+}
+
+.tala-controls select {
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  color: #f7fbff;
+  background: #10161c;
+}
+
+.tala-controls input {
+  accent-color: #f8d66d;
+}
+
+.tala-beats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(48px, 1fr));
+  gap: 8px;
+}
+
+.tala-beats span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: #c5d0da;
+  background: rgba(255, 255, 255, 0.06);
+  font-weight: 900;
+}
+
+.tala-beats span.sam {
+  border-color: rgba(103, 232, 198, 0.5);
+}
+
+.tala-beats span.active {
+  color: #081015;
+  background: #f8d66d;
+}
+
+.tala-beats span.sam.active {
+  background: #67e8c6;
+}
+
+@media (max-width: 620px) {
+  .tala-header,
+  .tala-controls {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+}

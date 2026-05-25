@@ -1,0 +1,51 @@
+.shruti-drone {
+  display: grid;
+  grid-template-columns: minmax(160px, 1fr) auto minmax(180px, 0.7fr);
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 8px;
+  background: rgba(8, 10, 13, 0.54);
+}
+
+.shruti-drone span,
+.shruti-drone label {
+  color: #90a0ad;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.shruti-drone strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 22px;
+}
+
+.shruti-drone button {
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid rgba(103, 232, 198, 0.42);
+  border-radius: 8px;
+  color: #081015;
+  background: #67e8c6;
+  cursor: pointer;
+  font-weight: 900;
+}
+
+.shruti-drone label {
+  display: grid;
+  gap: 8px;
+}
+
+.shruti-drone input {
+  accent-color: #67e8c6;
+}
+
+@media (max-width: 920px) {
+  .shruti-drone {
+    grid-template-columns: 1fr;
+  }
+}

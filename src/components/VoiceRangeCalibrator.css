@@ -1,0 +1,79 @@
+.voice-calibrator {
+  display: grid;
+  gap: 16px;
+  max-width: 1180px;
+  margin: 0 auto 22px;
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.055);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.24);
+}
+
+.voice-calibrator-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.voice-calibrator span,
+.voice-range-grid span {
+  color: #90a0ad;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.voice-calibrator-header strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 24px;
+}
+
+.voice-calibrator p {
+  margin: 8px 0 0;
+  color: #c5d0da;
+}
+
+.voice-calibrator button {
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid rgba(103, 232, 198, 0.45);
+  border-radius: 8px;
+  color: #081015;
+  background: #67e8c6;
+  cursor: pointer;
+  font-weight: 900;
+}
+
+.voice-range-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.voice-range-grid div {
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 8px;
+  background: rgba(8, 10, 13, 0.54);
+}
+
+.voice-range-grid strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 30px;
+}
+
+.save-range-button {
+  width: fit-content;
+}
+
+@media (max-width: 760px) {
+  .voice-calibrator-header,
+  .voice-range-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}

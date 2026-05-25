@@ -1,0 +1,133 @@
+export const RAGAS = {
+  mohanam: {
+    id: "mohanam",
+    name: "Mohanam",
+    melakarta: "Audava raga",
+    arohana: ["sa", "ri2", "ga3", "pa", "da2", "sa-high"],
+    avarohana: ["sa-high", "da2", "pa", "ga3", "ri2", "sa"],
+    phrases: [
+      ["sa", "ri2", "ga3"],
+      ["ga3", "pa", "da2", "pa"],
+      ["sa", "ri2", "ga3", "pa", "da2", "sa-high"],
+      ["sa-high", "da2", "pa", "ga3", "ri2", "sa"],
+    ],
+  },
+  kalyani: {
+    id: "kalyani",
+    name: "Kalyani",
+    melakarta: "65th melakarta",
+    arohana: ["sa", "ri2", "ga3", "ma2", "pa", "da2", "ni3", "sa-high"],
+    avarohana: ["sa-high", "ni3", "da2", "pa", "ma2", "ga3", "ri2", "sa"],
+    phrases: [
+      ["sa", "ri2", "ga3", "ma2"],
+      ["ma2", "pa", "da2", "ni3", "sa-high"],
+      ["sa-high", "ni3", "da2", "pa"],
+      ["pa", "ma2", "ga3", "ri2", "sa"],
+    ],
+  },
+  shankarabharanam: {
+    id: "shankarabharanam",
+    name: "Shankarabharanam",
+    melakarta: "29th melakarta",
+    arohana: ["sa", "ri2", "ga3", "ma1", "pa", "da2", "ni3", "sa-high"],
+    avarohana: ["sa-high", "ni3", "da2", "pa", "ma1", "ga3", "ri2", "sa"],
+    phrases: [
+      ["sa", "ri2", "ga3", "ma1"],
+      ["ga3", "ma1", "pa", "da2"],
+      ["pa", "da2", "ni3", "sa-high"],
+      ["sa-high", "ni3", "da2", "pa", "ma1", "ga3", "ri2", "sa"],
+    ],
+  },
+  mayamalavagowla: {
+    id: "mayamalavagowla",
+    name: "Mayamalavagowla",
+    melakarta: "15th melakarta",
+    arohana: ["sa", "ri1", "ga3", "ma1", "pa", "da1", "ni3", "sa-high"],
+    avarohana: ["sa-high", "ni3", "da1", "pa", "ma1", "ga3", "ri1", "sa"],
+    phrases: [
+      ["sa", "ri1", "ga3", "ma1"],
+      ["ma1", "pa", "da1", "ni3"],
+      ["sa", "ri1", "ga3", "ma1", "pa"],
+      ["sa-high", "ni3", "da1", "pa", "ma1", "ga3", "ri1", "sa"],
+    ],
+  },
+  hamsadhwani: {
+    id: "hamsadhwani",
+    name: "Hamsadhwani",
+    melakarta: "Audava janya",
+    arohana: ["sa", "ri2", "ga3", "pa", "ni3", "sa-high"],
+    avarohana: ["sa-high", "ni3", "pa", "ga3", "ri2", "sa"],
+    phrases: [
+      ["sa", "ri2", "ga3", "pa"],
+      ["ga3", "pa", "ni3", "sa-high"],
+      ["sa-high", "ni3", "pa"],
+      ["pa", "ga3", "ri2", "sa"],
+    ],
+  },
+  hindolam: {
+    id: "hindolam",
+    name: "Hindolam",
+    melakarta: "Audava janya",
+    arohana: ["sa", "ga2", "ma1", "da1", "ni2", "sa-high"],
+    avarohana: ["sa-high", "ni2", "da1", "ma1", "ga2", "sa"],
+    phrases: [
+      ["sa", "ga2", "ma1"],
+      ["ma1", "da1", "ni2"],
+      ["sa", "ga2", "ma1", "da1", "ni2", "sa-high"],
+      ["sa-high", "ni2", "da1", "ma1", "ga2", "sa"],
+    ],
+  },
+  kharaharapriya: {
+    id: "kharaharapriya",
+    name: "Kharaharapriya",
+    melakarta: "22nd melakarta",
+    arohana: ["sa", "ri2", "ga2", "ma1", "pa", "da2", "ni2", "sa-high"],
+    avarohana: ["sa-high", "ni2", "da2", "pa", "ma1", "ga2", "ri2", "sa"],
+    phrases: [
+      ["sa", "ri2", "ga2", "ma1"],
+      ["ga2", "ma1", "pa", "da2"],
+      ["pa", "da2", "ni2", "sa-high"],
+      ["sa-high", "ni2", "da2", "pa", "ma1", "ga2", "ri2", "sa"],
+    ],
+  },
+};
+
+export const GUIDED_LESSONS = [
+  {
+    description: "Center the tonic and listen for steadiness.",
+    id: "hold-sa",
+    ragaId: "mohanam",
+    title: "Hold Sa",
+    phrases: [["sa"], ["sa-high"], ["sa"]],
+  },
+  {
+    description: "Build the tonal frame before moving through phrases.",
+    id: "sa-pa-sa",
+    ragaId: "mohanam",
+    title: "Sa Pa Sa",
+    phrases: [["sa", "pa", "sa-high"], ["sa-high", "pa", "sa"]],
+  },
+  {
+    description: "A beginner-friendly varisai pattern in Mayamalavagowla.",
+    id: "sarali-1",
+    ragaId: "mayamalavagowla",
+    title: "Sarali Varisai 1",
+    phrases: [
+      ["sa", "ri1", "ga3", "ma1"],
+      ["ri1", "ga3", "ma1", "pa"],
+      ["ga3", "ma1", "pa", "da1"],
+      ["ma1", "pa", "da1", "ni3"],
+    ],
+  },
+  {
+    description: "Short Mohanam movements for raga identity.",
+    id: "mohanam-phrases",
+    ragaId: "mohanam",
+    title: "Mohanam Phrases",
+    phrases: [
+      ["sa", "ri2", "ga3", "pa"],
+      ["ga3", "pa", "da2", "sa-high"],
+      ["sa-high", "da2", "pa", "ga3"],
+    ],
+  },
+];

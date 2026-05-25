@@ -1,0 +1,363 @@
+.swara-page {
+  min-height: 100vh;
+  padding: 32px;
+  color: #f7fbff;
+  background:
+    radial-gradient(circle at top left, rgba(0, 255, 170, 0.12), transparent 28rem),
+    linear-gradient(135deg, #0b0f14 0%, #14191f 48%, #080a0d 100%);
+}
+
+.swara-hero {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 1180px;
+  margin: 0 auto 28px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #67e8c6;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.swara-hero h1 {
+  margin: 0;
+  font-size: clamp(40px, 6vw, 72px);
+  line-height: 0.95;
+}
+
+.hero-copy {
+  max-width: 650px;
+  margin: 18px 0 0;
+  color: #b9c4cf;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.hero-controls {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.hero-controls label {
+  display: grid;
+  gap: 8px;
+  color: #9fb0bf;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.hero-controls select,
+.ghost-button,
+.text-button,
+.mic-alert button {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  color: #f7fbff;
+  background: rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+}
+
+.hero-controls select {
+  min-width: 96px;
+}
+
+.ghost-button:hover,
+.text-button:hover,
+.mic-alert button:hover {
+  border-color: rgba(103, 232, 198, 0.65);
+  background: rgba(103, 232, 198, 0.14);
+}
+
+.practice-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(320px, 0.8fr);
+  gap: 22px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.practice-panel,
+.coach-panel,
+.mic-alert {
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.055);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.24);
+}
+
+.practice-panel {
+  padding: 22px;
+}
+
+.coach-panel {
+  display: grid;
+  gap: 18px;
+  align-content: start;
+  padding: 22px;
+}
+
+.swara-keyboard {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(70px, 1fr));
+  gap: 12px;
+}
+
+.swara-card {
+  display: grid;
+  align-content: center;
+  gap: 10px;
+  min-height: 142px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: #f7fbff;
+  background: rgba(8, 10, 13, 0.82);
+  cursor: pointer;
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease,
+    background 160ms ease;
+}
+
+.swara-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(103, 232, 198, 0.42);
+}
+
+.swara-card span {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.swara-card small {
+  min-height: 32px;
+  color: #98a8b5;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.swara-card.is-target {
+  border-color: #67e8c6;
+  background: linear-gradient(180deg, rgba(103, 232, 198, 0.24), rgba(8, 10, 13, 0.84));
+}
+
+.swara-card.is-detected {
+  box-shadow: inset 0 -4px 0 #f8d66d;
+}
+
+.swara-card.is-target.is-detected {
+  box-shadow:
+    0 0 0 1px rgba(103, 232, 198, 0.5),
+    inset 0 -4px 0 #67e8c6;
+}
+
+.practice-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #c7d2dc;
+}
+
+.toggle-row input {
+  width: 18px;
+  height: 18px;
+  accent-color: #67e8c6;
+}
+
+.readout-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.readout-grid div,
+.pitch-meter,
+.feedback-card {
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 8px;
+  background: rgba(8, 10, 13, 0.54);
+}
+
+.readout-grid div {
+  display: grid;
+  gap: 6px;
+  padding: 16px;
+}
+
+.readout-grid span,
+.feedback-card span {
+  color: #90a0ad;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.readout-grid strong {
+  font-size: 24px;
+}
+
+.pitch-meter {
+  padding: 18px;
+}
+
+.meter-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+  color: #c7d2dc;
+}
+
+.meter-track {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 0.46fr 1fr;
+  height: 12px;
+  overflow: visible;
+  border-radius: 999px;
+  background: #26303a;
+}
+
+.meter-zone {
+  min-width: 0;
+}
+
+.meter-zone.low {
+  border-radius: 999px 0 0 999px;
+  background: #6aa7ff;
+}
+
+.meter-zone.center {
+  background: #67e8c6;
+}
+
+.meter-zone.high {
+  border-radius: 0 999px 999px 0;
+  background: #f8d66d;
+}
+
+.meter-marker {
+  position: absolute;
+  top: 50%;
+  width: 22px;
+  height: 22px;
+  border: 3px solid #081015;
+  border-radius: 50%;
+  background: #ffffff;
+  transform: translate(-50%, -50%);
+  transition: left 120ms ease;
+}
+
+.meter-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  color: #90a0ad;
+  font-size: 12px;
+}
+
+.feedback-card {
+  padding: 18px;
+}
+
+.feedback-card strong {
+  display: block;
+  margin-top: 10px;
+  font-size: 30px;
+}
+
+.feedback-card p {
+  margin: 10px 0 0;
+  color: #c5d0da;
+  line-height: 1.5;
+}
+
+.feedback-card.perfect {
+  border-color: rgba(103, 232, 198, 0.45);
+}
+
+.feedback-card.low {
+  border-color: rgba(106, 167, 255, 0.45);
+}
+
+.feedback-card.high {
+  border-color: rgba(248, 214, 109, 0.5);
+}
+
+.mic-alert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 1180px;
+  margin: 0 auto 22px;
+  padding: 14px 16px;
+  color: #f8d66d;
+}
+
+@media (max-width: 920px) {
+  .swara-page {
+    padding: 22px;
+  }
+
+  .swara-hero,
+  .practice-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .swara-hero {
+    display: grid;
+    align-items: start;
+  }
+
+  .hero-controls {
+    justify-content: flex-start;
+  }
+
+  .practice-layout {
+    display: grid;
+  }
+
+  .swara-keyboard {
+    grid-template-columns: repeat(4, minmax(74px, 1fr));
+  }
+
+}
+
+@media (max-width: 540px) {
+  .swara-page {
+    padding: 16px;
+  }
+
+  .swara-keyboard {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .readout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .practice-panel,
+  .coach-panel {
+    padding: 16px;
+  }
+}

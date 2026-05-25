@@ -1,0 +1,42 @@
+.recording-panel {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 8px;
+  background: rgba(8, 10, 13, 0.54);
+}
+
+.recording-panel span {
+  color: #90a0ad;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.recording-panel strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 22px;
+}
+
+.recording-panel p {
+  margin: 8px 0 0;
+  color: #c5d0da;
+  line-height: 1.45;
+}
+
+.recording-panel button {
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid rgba(103, 232, 198, 0.45);
+  border-radius: 8px;
+  color: #081015;
+  background: #67e8c6;
+  cursor: pointer;
+  font-weight: 900;
+}
+
+.recording-panel audio {
+  width: 100%;
+}

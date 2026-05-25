@@ -1,0 +1,138 @@
+.profile-page {
+  min-height: 100vh;
+  padding: 32px;
+  color: #f7fbff;
+  background:
+    radial-gradient(circle at top right, rgba(103, 232, 198, 0.12), transparent 28rem),
+    linear-gradient(135deg, #080a0d 0%, #14191f 50%, #0b0f14 100%);
+}
+
+.profile-hero {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 1180px;
+  margin: 0 auto 28px;
+}
+
+.profile-hero h1 {
+  margin: 0;
+  font-size: clamp(40px, 6vw, 72px);
+  line-height: 0.95;
+}
+
+.profile-hero button {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid rgba(248, 214, 109, 0.45);
+  border-radius: 8px;
+  color: #f7fbff;
+  background: rgba(248, 214, 109, 0.12);
+  cursor: pointer;
+}
+
+.profile-grid,
+.profile-panels {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.profile-panels {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+@media (max-width: 1120px) {
+  .profile-panels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.progress-metric,
+.progress-list {
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.055);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.24);
+}
+
+.progress-metric {
+  display: grid;
+  gap: 10px;
+  padding: 18px;
+}
+
+.progress-metric span,
+.progress-list > span {
+  color: #90a0ad;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.progress-metric strong {
+  font-size: clamp(28px, 4vw, 44px);
+}
+
+.progress-list {
+  padding: 18px;
+}
+
+.progress-list div {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.progress-list p {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 0;
+  padding: 13px 14px;
+  border-radius: 8px;
+  color: #c5d0da;
+  background: rgba(8, 10, 13, 0.54);
+}
+
+.progress-list b {
+  color: #f7fbff;
+}
+
+.progress-list strong {
+  color: #67e8c6;
+}
+
+.empty-progress {
+  display: block;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .profile-page {
+    padding: 22px;
+  }
+
+  .profile-hero,
+  .profile-grid,
+  .profile-panels {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 540px) {
+  .profile-page {
+    padding: 16px;
+  }
+}
